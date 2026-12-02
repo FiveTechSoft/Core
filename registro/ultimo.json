@@ -1,6 +1,6 @@
 {
  "app": "Core",
- "ejecutado_en": "2026-12-01T02:16:46.843Z",
+ "ejecutado_en": "2026-12-02T02:43:37.739Z",
  "origen": "GitHub Actions (Chrome sin cabeza), no es el navegador del usuario",
  "veredicto": "CON_ERRORES",
  "eventos_antes": 1,
@@ -10,7 +10,7 @@
   {
    "paso": "BETA genera un pedido (ciclo autonomo)",
    "ok": true,
-   "ms": 31,
+   "ms": 11,
    "resultado": {
     "pedidos_nuevos": 1
    }
@@ -18,10 +18,10 @@
   {
    "paso": "ALPHA responde con el modelo real",
    "ok": true,
-   "ms": 5454,
+   "ms": 5100,
    "resultado": {
     "ultima_llamada": {
-     "ms": 5443,
+     "ms": 5094,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -34,10 +34,10 @@
   {
    "paso": "BETA responde con el modelo real",
    "ok": true,
-   "ms": 4983,
+   "ms": 4578,
    "resultado": {
     "ultima_llamada": {
-     "ms": 4978,
+     "ms": 4574,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -50,10 +50,10 @@
   {
    "paso": "GAMMA responde con el modelo real",
    "ok": true,
-   "ms": 6216,
+   "ms": 4646,
    "resultado": {
     "ultima_llamada": {
-     "ms": 6206,
+     "ms": 4642,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -66,17 +66,17 @@
  ],
  "llamadas_modelo": [
   {
-   "ms": 5443,
+   "ms": 5094,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   },
   {
-   "ms": 4978,
+   "ms": 4574,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   },
   {
-   "ms": 6206,
+   "ms": 4642,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   }
@@ -123,16 +123,8 @@
    "estado": 429
   },
   {
-   "url": "https://api.fivetechsoft.com/zen/v1/chat/completions",
-   "estado": 429
-  },
-  {
    "url": "https://api.fivetechsupport.com/zen/v1/models",
    "estado": 200
-  },
-  {
-   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
-   "estado": 429
   },
   {
    "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
@@ -211,12 +203,20 @@
    "estado": 429
   },
   {
-   "url": "https://api.fivetechsoft.com/zen/v1/chat/completions",
+   "url": "https://api.fivetechsupport.com/zen/v1/models",
+   "estado": 200
+  },
+  {
+   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
    "estado": 429
   },
   {
-   "url": "https://api.fivetechsupport.com/zen/v1/models",
-   "estado": 200
+   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
+   "estado": 429
+  },
+  {
+   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
+   "estado": 429
   },
   {
    "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
@@ -265,7 +265,7 @@
  ],
  "eventos_recientes": [
   {
-   "occurred_at": "2026-12-01T02:16:29.841Z",
+   "occurred_at": "2026-12-02T02:43:23.241Z",
    "actor": "BETA",
    "action": "pedido_generado",
    "entity_type": "sales_order",
