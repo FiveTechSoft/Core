@@ -1,6 +1,6 @@
 {
  "app": "Core",
- "ejecutado_en": "2026-12-19T21:24:33.946Z",
+ "ejecutado_en": "2026-12-20T12:26:20.185Z",
  "origen": "GitHub Actions (Chrome sin cabeza), no es el navegador del usuario",
  "veredicto": "CON_ERRORES",
  "eventos_antes": 1,
@@ -10,7 +10,7 @@
   {
    "paso": "BETA genera un pedido (ciclo autonomo)",
    "ok": true,
-   "ms": 9,
+   "ms": 64,
    "resultado": {
     "pedidos_nuevos": 1
    }
@@ -18,10 +18,10 @@
   {
    "paso": "ALPHA responde con el modelo real",
    "ok": true,
-   "ms": 6336,
+   "ms": 6169,
    "resultado": {
     "ultima_llamada": {
-     "ms": 6331,
+     "ms": 6157,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -34,10 +34,10 @@
   {
    "paso": "BETA responde con el modelo real",
    "ok": true,
-   "ms": 5644,
+   "ms": 5495,
    "resultado": {
     "ultima_llamada": {
-     "ms": 5639,
+     "ms": 5488,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -50,10 +50,10 @@
   {
    "paso": "GAMMA responde con el modelo real",
    "ok": true,
-   "ms": 5755,
+   "ms": 5568,
    "resultado": {
     "ultima_llamada": {
-     "ms": 5750,
+     "ms": 5565,
      "ok": false,
      "error": "Servicio no disponible (HTTP 429)"
     },
@@ -66,17 +66,17 @@
  ],
  "llamadas_modelo": [
   {
-   "ms": 6331,
+   "ms": 6157,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   },
   {
-   "ms": 5639,
+   "ms": 5488,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   },
   {
-   "ms": 5750,
+   "ms": 5565,
    "ok": false,
    "error": "Servicio no disponible (HTTP 429)"
   }
@@ -265,7 +265,7 @@
  ],
  "eventos_recientes": [
   {
-   "occurred_at": "2026-12-19T21:24:16.006Z",
+   "occurred_at": "2026-12-20T12:26:02.583Z",
    "actor": "BETA",
    "action": "pedido_generado",
    "entity_type": "sales_order",
