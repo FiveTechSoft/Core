@@ -1,6 +1,6 @@
 {
  "app": "Core",
- "ejecutado_en": "2026-12-30T06:37:36.678Z",
+ "ejecutado_en": "2026-12-30T19:37:53.207Z",
  "origen": "GitHub Actions (Chrome sin cabeza), no es el navegador del usuario",
  "veredicto": "CON_ERRORES",
  "eventos_antes": 1,
@@ -10,7 +10,7 @@
   {
    "paso": "BETA genera un pedido (ciclo autonomo)",
    "ok": true,
-   "ms": 65,
+   "ms": 15,
    "resultado": {
     "pedidos_nuevos": 1
    }
@@ -18,12 +18,12 @@
   {
    "paso": "ALPHA responde con el modelo real",
    "ok": true,
-   "ms": 7449,
+   "ms": 7829,
    "resultado": {
     "ultima_llamada": {
-     "ms": 7438,
+     "ms": 7823,
      "ok": false,
-     "error": "Servicio no disponible (HTTP 429)"
+     "error": "Servicio no disponible (HTTP 403)"
     },
     "estado_agente": {
      "actor": "BETA",
@@ -34,12 +34,12 @@
   {
    "paso": "BETA responde con el modelo real",
    "ok": true,
-   "ms": 6651,
+   "ms": 7052,
    "resultado": {
     "ultima_llamada": {
-     "ms": 6646,
+     "ms": 7041,
      "ok": false,
-     "error": "Servicio no disponible (HTTP 429)"
+     "error": "Servicio no disponible (HTTP 403)"
     },
     "estado_agente": {
      "actor": "BETA",
@@ -50,12 +50,12 @@
   {
    "paso": "GAMMA responde con el modelo real",
    "ok": true,
-   "ms": 6767,
+   "ms": 7720,
    "resultado": {
     "ultima_llamada": {
-     "ms": 6763,
+     "ms": 7714,
      "ok": false,
-     "error": "Servicio no disponible (HTTP 429)"
+     "error": "Servicio no disponible (HTTP 403)"
     },
     "estado_agente": {
      "actor": "BETA",
@@ -66,19 +66,19 @@
  ],
  "llamadas_modelo": [
   {
-   "ms": 7438,
+   "ms": 7823,
    "ok": false,
-   "error": "Servicio no disponible (HTTP 429)"
+   "error": "Servicio no disponible (HTTP 403)"
   },
   {
-   "ms": 6646,
+   "ms": 7041,
    "ok": false,
-   "error": "Servicio no disponible (HTTP 429)"
+   "error": "Servicio no disponible (HTTP 403)"
   },
   {
-   "ms": 6763,
+   "ms": 7714,
    "ok": false,
-   "error": "Servicio no disponible (HTTP 429)"
+   "error": "Servicio no disponible (HTTP 403)"
   }
  ],
  "red_api_modelo": [
@@ -123,6 +123,10 @@
    "estado": 429
   },
   {
+   "url": "https://api.fivetechsoft.com/zen/v1/chat/completions",
+   "estado": 403
+  },
+  {
    "url": "https://api.fivetechsupport.com/zen/v1/models",
    "estado": 200
   },
@@ -161,6 +165,10 @@
   {
    "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
    "estado": 429
+  },
+  {
+   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
+   "estado": 403
   },
   {
    "url": "https://api.fivetechsoft.com/zen/v1/models",
@@ -203,20 +211,12 @@
    "estado": 429
   },
   {
+   "url": "https://api.fivetechsoft.com/zen/v1/chat/completions",
+   "estado": 403
+  },
+  {
    "url": "https://api.fivetechsupport.com/zen/v1/models",
    "estado": 200
-  },
-  {
-   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
-   "estado": 429
-  },
-  {
-   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
-   "estado": 429
-  },
-  {
-   "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
-   "estado": 429
   },
   {
    "url": "https://api.fivetechsupport.com/zen/v1/chat/completions",
@@ -251,6 +251,10 @@
   {
    "tipo": "consola",
    "mensaje": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  },
+  {
+   "tipo": "consola",
+   "mensaje": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
   }
  ],
  "por_agente": [
@@ -265,7 +269,7 @@
  ],
  "eventos_recientes": [
   {
-   "occurred_at": "2026-12-30T06:37:15.520Z",
+   "occurred_at": "2026-12-30T19:37:30.204Z",
    "actor": "BETA",
    "action": "pedido_generado",
    "entity_type": "sales_order",
